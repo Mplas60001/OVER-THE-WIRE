@@ -1,4 +1,4 @@
-# OverTheWire: Bandit Wargame - Credentials & Linux Notes
+# OverTheWire: Bandit Wargame - Credentials & Personal Linux Notes
 
 ## Level Passwords
 
@@ -32,7 +32,7 @@
 ### File Management & Utilities
 * **File Measurement:** File sizes are measured in bytes (or using `c` for bytes/characters in commands like `find`).
 * **`file` Command:** Use `file -b <filename>` to inspect and determine an unknown file's type.
-* **`uniq` Command:** Compares adjacent lines only. To remove duplicates effectively,  you have to sort the file first (sort file.txt | uniq)
+* **`uniq` Command:** Compares adjacent lines only. To remove duplicates effectively,  you have to sort the file first (`sort file.txt | uniq`)
 * **File Types:** In long listings (`ls -l`), the first character indicates:
   * `-` : Regular file
   * `d` : Directory
@@ -61,7 +61,7 @@
   * **Public Key:** Placed on the remote server (`~/.ssh/authorized_keys`).
   * **Private Key:** Maintained securely on the local machine.
   * *Note:* SSH private keys require strict permission settings (e.g., `chmod 600 id_rsa`).
-* **Non-Interactive SSH Execution:** Execute remote commands directly without launching an interactive shell (ssh user@host "command_to_run")
+* **Non-Interactive SSH Execution:** Execute remote commands directly without launching an interactive shell (`ssh user@host "command_to_run"`)
 * **Localhost & Loopback:** Addresses in the `127.x.x.x` subnet (e.g., `127.0.0.1`) route to the local host machine.
 * **Protocols:**
   * **TCP:** Connection-oriented, reliable transmission protocol.
@@ -74,7 +74,7 @@
 ### Permissions & Execution
 * **Permission Notation (`chmod xxx`):** Triplet format representing User (owner), Group, and Others.
 * **Setuid Bit (`s`):** When set on an executable, users run the program with the file owner's privileges. Requires execution (`x`) permissions to be effective.
-* **Program Execution:** Execute binaries via their relative path (e.g., `./program`) or absolute path.
+* **Program Execution:** Execute binaries via their relative path (e.g. `./program`) or absolute path.
 
 ---
 
